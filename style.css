@@ -1,0 +1,68 @@
+div {
+    background-color: aqua;
+    text-align: center;
+    color: black;
+    width: 100px;
+    margin: 5px;
+}
+
+h2 {
+    position: static;
+    top: -10px;
+}
+
+h2 {
+    position: relative;
+    top: -50px;
+}
+
+h2 {
+    position: absolute;
+    color: black;
+    top: -10px;
+} 
+
+/* Chat Module CSS */
+
+.chat-container {
+    width: 400px;
+    padding: 15px;
+    background-color: aliceblue;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+#chat-box {
+    width: auto;
+    height: 250px;
+    background-color: white;
+    border: 1px solid gray;
+    text-align: left;
+    overflow-y: auto;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.chat-container input {
+    width: 70%;
+    padding: 8px;
+}
+
+.chat-container button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.user {
+    color: blue;
+    text-align: right;
+}
+
+.bot {
+    color: green;
+    text-align: left;
+    white-space: pre-wrap;
+}
